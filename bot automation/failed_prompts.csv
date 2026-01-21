@@ -1,0 +1,8 @@
+Timestamp,Prompt,Error
+2026-01-21 15:25:41,Show me 5-star hotels in Miami.,No link found
+2026-01-21 15:26:07,Show me restaurants in San Francisco.,No link found
+2026-01-21 15:26:32,Show me restaurants in SF.,No link found
+2026-01-21 15:26:58,Show me restaurants in Austin.,No link found
+2026-01-21 15:27:23,Show me restaurants in Atlanta.,No link found
+2026-01-21 15:27:49,Show me all restaurants in New York City.,No link found
+2026-01-21 15:28:14,Recommend top restaurants in Chicago.,No link found

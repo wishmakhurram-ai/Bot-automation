@@ -1,0 +1,60 @@
+Show me 5-star hotels in Miami.
+Show me restaurants in San Francisco.
+Show me restaurants in SF.
+Show me restaurants in Austin.
+Show me restaurants in Atlanta.
+Show me all restaurants in New York City.
+Recommend top restaurants in Chicago.
+Show me family restaurants in Dallas.
+Show me vegan restaurants in Seattle.
+Show me coffee shops in Seattle.
+Show me coffee shops in Denver.
+Show me coffee shops in NYC.
+Recommend coffee shops in Boston.
+Show me all coffee shops in Philadelphia.
+Show me nearby coffee shops in Chicago.
+Show me coffee shops in Los Angeles.
+Show me event venues in LA.
+Show me event spaces in Dallas.
+Show me event halls in New York City.
+Show me event halls in Boston.
+Show me all event spaces in Atlanta.
+Recommend meeting spaces in LA.
+Show me hotels and restaurants in Chicago.
+Show me hotels and event spaces in Boston.
+Show me hotels, restaurants, and coffee shops in Dallas.
+Show me coffee shops and event spaces in NYC.
+Show me hotels, restaurants, and event spaces in Los Angeles.
+Show me hotels in Boston on map.
+Show me coffee shops in NYC and display them on map.
+Show me recommendations in Chicago and map them.
+Show me restaurants in Chicago.
+Show me coffee shops in Seattle.
+Show me lounges in Chicago.
+Show me all recommendations in Boston.
+Show me all Dakota recommendations.
+Show all recommendations.
+Recommend places in NYC.
+Suggest places in Dallas.
+Show me hotels in Asgard.
+Show me restaurants in Gotham.
+Show me hotels in NYC and event spaces in Paris.
+What type of recommendations can I search for
+Recommendations.
+Show me hotels in an unknown area like Atlantis.
+Show me restaurants in 12345.
+Show me ☕ coffee shops in Miami.
+Show me hotels and cafés in LA.
+show me places for coffee in LA
+Show me hotels in @Chicago (special character).
+Show me event spaces in Los_Angeles (underscore).
+Show me long list of hotels in New York City.
+Show me hotels and restaurants and coffee shops and event spaces in Miami.
+Show me hotels in London and Toronto.
+Show me all available categories.
+Show me top-rated hotels in Boston.
+Show me recently added coffee shops in Seattle.
+Show me hotels in Miami please 😊.
+Show me hotels in Boston now!!!
+Recommend hotelssss in Chicago.
+Show me cafes in Los Angeles.
